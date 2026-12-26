@@ -1,0 +1,22 @@
+package Array;
+ 
+public class matix {
+    public static void main(String[] args) {
+     
+    
+    int arr[][] = { {1,2,3},{1,2,3}};
+
+    // System.out.println(arr.length);
+    // System.out.println(arr[i].length);
+
+    for(int i=0;i<arr.length;i++){
+        for(int k=1; k=arr[i].length;k++){
+            System.out.println(arr[i][k]);
+        }
+    }
+     
+
+
+    
+}
+}
